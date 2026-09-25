@@ -1,0 +1,22 @@
+{
+  "name": "evaluation-question-design",
+  "version": "1.0.0",
+  "description": "Design, prioritise and quality-assure evaluation questions and evaluation matrices for development and humanitarian programmes (OECD-DAC, UNEG, EU, World Bank, UNICEF, FCDO, ALNAP).",
+  "author": {
+    "name": "Oludotun Babayemi",
+    "url": "https://github.com/dutchy313"
+  },
+  "homepage": "https://github.com/dutchy313/evaluation-question-design-skill",
+  "repository": "https://github.com/dutchy313/evaluation-question-design-skill",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "evaluation",
+    "monitoring-and-evaluation",
+    "oecd-dac",
+    "uneg",
+    "evaluation-matrix",
+    "terms-of-reference",
+    "international-development",
+    "humanitarian"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "config": {
+    "default": true,
+    "MD013": false,   // long table rows and prose lines are intentional
+    "MD024": { "siblings_only": true },
+    "MD029": false,   // ToR excerpts keep their original question numbering
+    "MD033": false,
+    "MD036": false,
+    "MD041": false,   // SKILL.md and agents start with YAML frontmatter
+    "MD060": false    // compact (unaligned) tables are intentional
+  },
+  "ignores": ["LICENSE", "node_modules/**", "dist/**"]
+}

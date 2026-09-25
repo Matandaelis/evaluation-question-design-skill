@@ -1,0 +1,37 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate
+        run: python3 scripts/validate.py
+
+      - name: Build skill zip for Claude.ai upload
+        run: |
+          mkdir -p dist
+          cd skills
+          zip -r ../dist/evaluation-question-design.zip evaluation-question-design
+
+      - name: Extract release notes from CHANGELOG
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="$version" '
+            $0 ~ "^## \[" v "\]" {found=1; next}
+            found && /^## \[/ {exit}
+            found {print}
+          ' CHANGELOG.md > dist/notes.md
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: dist/evaluation-question-design.zip
+          body_path: dist/notes.md

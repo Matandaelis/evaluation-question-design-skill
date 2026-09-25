@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this skill in your work, please cite it as below."
+title: "Evaluation Question Design: a Claude skill for development and humanitarian evaluation"
+type: software
+authors:
+  - family-names: Babayemi
+    given-names: Oludotun
+    affiliation: Cloneshouse
+version: 1.0.0
+date-released: 2026-09-25
+license: CC-BY-4.0
+repository-code: "https://github.com/dutchy313/evaluation-question-design-skill"
+abstract: >-
+  A Claude Agent Skill and Claude Code plugin that helps evaluators and
+  commissioners design, prioritise and quality-assure evaluation questions and
+  build evaluation matrices, applying OECD-DAC (2019) criteria, UNEG norms and
+  standards, and donor-specific frameworks (EU, World Bank, UNICEF, FCDO, IFAD,
+  ALNAP humanitarian criteria).
+keywords:
+  - evaluation
+  - monitoring and evaluation
+  - OECD-DAC criteria
+  - UNEG
+  - evaluation matrix
+  - terms of reference
+  - international development
+  - Claude

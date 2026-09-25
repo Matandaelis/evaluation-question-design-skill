@@ -1,0 +1,31 @@
+name: New donor or commissioner adapter
+description: Propose support for another commissioner's evaluation framework.
+title: "[Adapter] "
+labels: ["enhancement", "donor-adapter"]
+body:
+  - type: input
+    id: commissioner
+    attributes:
+      label: Commissioner
+      placeholder: "e.g. Global Fund, Gavi, JICA, Sida, national evaluation system of Kenya"
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Criteria set and specifics
+      description: Which criteria does it use, and how do they map to OECD-DAC?
+    validations:
+      required: true
+  - type: textarea
+    id: mandatory
+    attributes:
+      label: Mandatory questions or requirements
+      description: What must every evaluation for this commissioner address?
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official sources
+      description: Evaluation policy, handbook or ToR template, with year and URL.
+    validations:
+      required: true

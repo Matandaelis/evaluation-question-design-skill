@@ -1,0 +1,19 @@
+{
+  "name": "cloneshouse-mel",
+  "owner": {
+    "name": "Oludotun Babayemi",
+    "url": "https://github.com/dutchy313"
+  },
+  "metadata": {
+    "description": "Monitoring, evaluation and learning (MEL) skills for Claude, from Cloneshouse."
+  },
+  "plugins": [
+    {
+      "name": "evaluation-question-design",
+      "source": "./",
+      "description": "Evaluation questions, evaluation matrices and ToR reviews for development and humanitarian programmes.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

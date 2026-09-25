@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node (markdownlint etc.)
+node_modules/
+
+# Build artefacts
+dist/
+*.zip
+
+# Local Claude Code settings
+.claude/settings.local.json
