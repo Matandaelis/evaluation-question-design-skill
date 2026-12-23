@@ -11,7 +11,14 @@ Primary sources read while building the M&E skills. Status: V = content read and
 | Evaluation ethics | UNEG Ethical Guidelines for Evaluation (2020): https://www.unevaluation.org/uneg_publications/uneg-ethical-guidelines-evaluation | V (principles); full text L |
 | Indicator reference sheets | USAID ADS 201maf, PIRS Guidance and Template: https://www.usaid.gov/about-us/agency-policy/series-200/references-chapter/201maf | V (excerpts) |
 | Kenya | Kenya National M&E Policy 2022 (State Department for Planning): https://www.planning.go.ke/faqs and https://med.planning.go.ke/nimes-policies | V (excerpts) |
-| Methods and impact evaluation | 3ie, World Bank DIME, Impact Evaluation in Practice | L |
+| Contribution analysis | BetterEvaluation: https://www.betterevaluation.org/methods-approaches/approaches/contribution-analysis | V |
+| Realist evaluation | BetterEvaluation: https://www.betterevaluation.org/methods-approaches/approaches/realist-evaluation | V |
+| Outcome harvesting | BetterEvaluation: https://www.betterevaluation.org/methods-approaches/approaches/outcome-harvesting | V |
+| Process tracing | BetterEvaluation: https://www.betterevaluation.org/methods-approaches/methods/process-tracing and CDI practice paper 10 | V (excerpts) |
+| Difference-in-differences | BetterEvaluation: https://www.betterevaluation.org/methods-approaches/methods/difference-difference and Impact Evaluation in Practice (World Bank) | V (excerpts) |
+| Focus groups | BetterEvaluation: https://www.betterevaluation.org/methods-approaches/methods/focus-groups; USAID TIPS Conducting focus group interviews | V (excerpts) |
+| Skill authoring | Anthropic, Skill authoring best practices: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices | V |
+| Impact evaluation guidance | 3ie, World Bank DIME, full Impact Evaluation in Practice | L |
 | Sampling and surveys | DHS, MICS, LSMS survey guidance | L |
 | UNEG norms and standards, UN-SWAP | https://www.unevaluation.org | L |
 
