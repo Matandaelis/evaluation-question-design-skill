@@ -1,6 +1,6 @@
 ---
 name: reporting-and-utilisation
-description: Write evaluation and monitoring reports, briefs and management responses, and plan dissemination and use of findings.
+description: Write evaluation and monitoring reports, briefs and management responses, and plan dissemination and use of findings. Use when drafting or reviewing an evaluation or monitoring report, writing a management response, or planning how findings will reach decision makers.
 ---
 
 # Reporting and Utilisation

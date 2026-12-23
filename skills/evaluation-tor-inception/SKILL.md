@@ -1,6 +1,6 @@
 ---
 name: evaluation-tor-inception
-description: Draft and review evaluation Terms of Reference, inception reports, work plans, budgets and evaluator selection criteria.
+description: Draft and review evaluation Terms of Reference, inception reports, work plans, budgets and evaluator selection criteria. Use when commissioning an evaluation, writing or reviewing a ToR, or preparing or assessing an inception report.
 ---
 
 # Evaluation ToR and Inception

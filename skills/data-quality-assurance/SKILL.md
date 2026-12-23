@@ -1,6 +1,6 @@
 ---
 name: data-quality-assurance
-description: Assess and improve monitoring data quality using the five data quality standards (validity, reliability, integrity, precision, timeliness), DQAs, verification and remote or third-party monitoring.
+description: Assess and improve monitoring data quality using the five data quality standards (validity, reliability, integrity, precision, timeliness), DQAs, verification and remote or third-party monitoring. Use when planning or running a data quality assessment, checking whether indicator data can be trusted, or fixing weak data collection and reporting.
 ---
 
 # Data Quality Assurance

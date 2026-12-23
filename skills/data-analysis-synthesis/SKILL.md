@@ -1,6 +1,6 @@
 ---
 name: data-analysis-synthesis
-description: Analyse, triangulate and synthesise evidence into evaluative judgements, findings, conclusions and recommendations using rubrics and evidence-strength grading.
+description: Analyse, triangulate and synthesise evidence into evaluative judgements, findings, conclusions and recommendations using rubrics and evidence-strength grading. Use when evaluation data has been collected and must be turned into findings, or when reviewing whether conclusions and recommendations are supported by the evidence.
 ---
 
 # Data Analysis and Synthesis

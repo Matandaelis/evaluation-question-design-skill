@@ -1,6 +1,6 @@
 ---
 name: mel-learning-accountability
-description: Build learning and accountability systems: learning agendas, adaptive management, feedback and complaints mechanisms, accountability to affected populations, after-action reviews.
+description: Build learning and accountability systems: learning agendas, adaptive management, feedback and complaints mechanisms, accountability to affected populations, after-action reviews. Use when setting up learning events or adaptive management, designing a feedback and complaints mechanism, or showing how a programme answers to the people it serves.
 ---
 
 # MEL: Learning and Accountability

@@ -1,6 +1,6 @@
 ---
 name: sampling-and-survey-design
-description: Design samples, sample size calculations, survey instruments and fieldwork protocols for household, facility and phone surveys.
+description: Design samples, sample size calculations, survey instruments and fieldwork protocols for household, facility and phone surveys. Use when sizing a sample, choosing a sampling method, drafting a questionnaire, or planning enumerator training and fieldwork.
 ---
 
 # Sampling and Survey Design

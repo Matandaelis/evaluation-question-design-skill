@@ -1,6 +1,6 @@
 ---
 name: specialised-evaluation
-description: Adapt M&E to specialised contexts: humanitarian (ALNAP 2025 guide), Kenya public sector (NIMES/CIMES), gender-transformative, value for money, climate and environment, systems and developmental evaluation.
+description: Adapt M&E to specialised contexts: humanitarian (ALNAP 2025 guide), Kenya public sector (NIMES/CIMES), gender-transformative, value for money, climate and environment, systems and developmental evaluation. Use when work is humanitarian, for a Kenyan government programme, or involves one of these specialised areas, or when the OECD criteria need explaining or adapting to a context.
 ---
 
 # Specialised Evaluation
